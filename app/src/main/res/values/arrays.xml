@@ -1,0 +1,8 @@
+<resources>
+    <string-array name="metric_options">
+        <item>@string/metric_sentences</item>
+        <item>@string/metric_words</item>
+        <item>@string/metric_chars</item>
+        <item>@string/metric_numbers</item>
+    </string-array>
+</resources>
